@@ -1,0 +1,20 @@
+.env
+outputs/
+__pycache__/
+*.pyc
+.playwright-mcp/
+
+# 이 저장소와 무관한 다른 프로젝트 파일 (영상 파이프라인만 공개)
+bbc_crawler.js
+bbc_news.csv
+space-k.html
+spacek-rocket.html
+spacek-deploy/
+SPACE-K.md
+package.json
+package-lock.json
+skills-lock.json
+.agents/
+.claude/
+node_modules/
+CLAUDE.md

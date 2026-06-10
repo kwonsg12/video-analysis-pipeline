@@ -1,0 +1,11 @@
+# 공통 (online/offline 모두 필요)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+python-dotenv>=1.0
+openai>=1.30          # local 모드에서도 사용 (Ollama의 OpenAI 호환 API 호출)
+scenedetect>=0.7
+opencv-python>=4.9
+
+# 오프라인(PROVIDER=local) 전사용. online 전용이면 설치 생략 가능.
+faster-whisper>=1.0
